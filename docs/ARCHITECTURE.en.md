@@ -2,7 +2,7 @@
 
 > [简体中文](ARCHITECTURE.md) | English
 >
-> Version 1.4.1 · Windows 10/11 x64 · Electron 33 + rclone + WinFsp + plain HTML/CSS/JS
+> Version 1.4.2 · Windows 10/11 x64 · Electron 33 + rclone + WinFsp + plain HTML/CSS/JS
 >
 > This is a condensed English version. The [Chinese document](ARCHITECTURE.md) is the complete reference: it adds data-format examples, step-by-step extension guides (section 10), troubleshooting tips (section 11) and the full regression checklists (sections 13 and 16.9). See [CONTRIBUTING.en.md](../CONTRIBUTING.en.md) for how to contribute.
 

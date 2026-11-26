@@ -2,9 +2,14 @@
 
 简体中文 | [English](CHANGELOG.en.md)
 
-格式参考 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/)，版本号遵循 [语义化版本](https://semver.org/lang/zh-CN/)。1.4.1 是第一个公开发布的版本，之前的版本没有在 GitHub 上发布。
+格式参考 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/)，版本号遵循 [语义化版本](https://semver.org/lang/zh-CN/)。1.4.2 是第一个公开发布的版本，之前的版本没有在 GitHub 上发布。
 
 ## [未发布]
+
+## [1.4.2] - 2026-11-26
+
+### 修复
+- 打包流程下载 rclone 后解压失败：改用 Windows 自带的 `bsdtar` 解压，不再调用 PowerShell 的 `Expand-Archive`（在 pwsh 下运行时它会加载不兼容的模块版本而报错）。
 
 ## [1.4.1] - 2026-11-26
 

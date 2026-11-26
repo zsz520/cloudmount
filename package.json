@@ -1,7 +1,7 @@
 {
   "name": "cloudmount",
   "productName": "CloudMount",
-  "version": "1.4.1",
+  "version": "1.4.2",
   "description": "CloudMount - 将 WebDAV / FTP / SFTP 远程目录挂载为 Windows 本地磁盘，并支持本地文件夹双向同步 / 克隆",
   "author": {
     "name": "橙子陈 (Chen-hash30)",

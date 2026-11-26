@@ -2,7 +2,7 @@
 
 > 简体中文 | [English](ARCHITECTURE.en.md)
 >
-> 版本：1.4.1　｜　平台：Windows 10/11 x64　｜　技术栈：Electron 33 + rclone + WinFsp + 原生 HTML/CSS/JS
+> 版本：1.4.2　｜　平台：Windows 10/11 x64　｜　技术栈：Electron 33 + rclone + WinFsp + 原生 HTML/CSS/JS
 >
 > 本文写给想参与开发或二次开发的人。读完应能回答：这是什么、怎么跑起来、怎么打包、代码是怎么组织的、核心机制如何实现、改功能该动哪里、有哪些坑。参与贡献的流程见 [CONTRIBUTING.md](../CONTRIBUTING.md)。
 
@@ -581,6 +581,7 @@ rclone 没有“暂停上传”接口。CloudMount 用 `vfs/queue-set-expiry` �
 | 1.3.0 | 上传队列控制（暂停 / 继续 / 立即上传 / 中断）；防资源管理器卡顿（缩短超时、慢速网络优化）；直连模式非流式服务器提示；挂载命令写入日志；开发模式开发者工具；开发者文档 |
 | 1.4.0 | 文件夹同步：本地文件夹 ⇄ 远程连接 / 本地文件夹，双向同步、克隆、备份；可选自动同步（实时监视 + 定时检查）；比对与逐项调整动作；文本差异查看、MD5 内容比较、外部比较工具；冲突处理；历史版本、删除保护；同步历史与日志 |
 | 1.4.1 | 开源发布：MIT 协议；设置中新增“关于”（作者、项目源码、反馈问题）；`npm test`；GitHub 模板与自动打包流程 |
+| 1.4.2 | 打包修复：下载 rclone 后改用 Windows 自带的 bsdtar 解压，修复 Expand-Archive 在 pwsh 下报错 |
 
 完整的更新记录见 [CHANGELOG.md](../CHANGELOG.md)。
 

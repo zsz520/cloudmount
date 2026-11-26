@@ -2,9 +2,14 @@
 
 [简体中文](CHANGELOG.md) | English
 
-The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/). 1.4.1 is the first public release; earlier versions were not published on GitHub.
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/). 1.4.2 is the first public release; earlier versions were not published on GitHub.
 
 ## [Unreleased]
+
+## [1.4.2] - 2026-11-26
+
+### Fixed
+- The build failed to extract the downloaded rclone archive: extraction now uses the bundled Windows `bsdtar` instead of PowerShell `Expand-Archive`, which fails under pwsh because an incompatible module version gets loaded.
 
 ## [1.4.1] - 2026-11-26
 

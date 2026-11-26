@@ -70,7 +70,10 @@ async function fetchRclone() {
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'cm-rclone-'));
   const zip = path.join(tmp, 'rclone.zip');
   fs.writeFileSync(zip, zipBuf);
-  execFileSync('powershell.exe', ['-NoProfile', '-Command', `Expand-Archive -LiteralPath '${zip}' -DestinationPath '${tmp}' -Force`], { stdio: 'inherit' });
+  // 不能用 Expand-Archive：在 pwsh 下运行时 powershell.exe 会继承 PS7 的模块路径，加载到不兼容的版本后解压直接失败。
+  // 也不能直接调 tar：PATH 里的 Git tar（GNU tar）不认 zip，且会把 C: 当远程主机。这里指定 Windows 自带的 bsdtar。
+  const bsdtar = path.join(process.env.SystemRoot || 'C:\\Windows', 'System32', 'tar.exe');
+  execFileSync(bsdtar, ['-xf', zip, '-C', tmp], { stdio: 'inherit' });
   const exe = findFile(tmp, 'rclone.exe');
   if (!exe) throw new Error('压缩包中未找到 rclone.exe');
   fs.copyFileSync(exe, target);
