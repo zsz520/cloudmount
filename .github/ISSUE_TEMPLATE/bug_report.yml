@@ -1,0 +1,76 @@
+name: Bug 报告 / Bug report
+description: 软件出现错误或行为不符合预期 / Something doesn't work as expected
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！提交前请搜索一下是否已有相同的 Issue。**安全问题请不要在这里提交**，请看 [SECURITY.md](https://github.com/Chen-hash30/cloudmount/blob/main/SECURITY.md)。
+        Thanks for reporting! Please search existing issues first. **Do not report security issues here** — see [SECURITY.md](https://github.com/Chen-hash30/cloudmount/blob/main/SECURITY.md).
+  - type: input
+    id: version
+    attributes:
+      label: CloudMount 版本 / Version
+      description: 设置 → 关于 / Settings → About
+      placeholder: "1.4.1"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows 版本 / Windows version
+      placeholder: "Windows 11 23H2"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: 涉及功能 / Area
+      options:
+        - 挂载 / Mounting
+        - 文件夹同步 / Folder sync
+        - 流量、限速与配额 / Traffic, limits and quotas
+        - 界面 / UI
+        - 安装与打包 / Installation and build
+        - 其他 / Other
+    validations:
+      required: true
+  - type: input
+    id: server
+    attributes:
+      label: 协议与服务器 / Protocol and server
+      description: 例如 WebDAV · Nextcloud 28、SFTP · OpenSSH / e.g. WebDAV · Nextcloud 28, SFTP · OpenSSH
+  - type: dropdown
+    id: mode
+    attributes:
+      label: 传输模式 / Transfer mode
+      options:
+        - 本地优先 / Local first
+        - 即时同步 / Instant sync
+        - 直连 / Direct
+        - 不涉及 / Not applicable
+  - type: textarea
+    id: what
+    attributes:
+      label: 问题描述 / What happened
+      description: 实际发生了什么，期望是什么 / What happened, and what you expected
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤 / Steps to reproduce
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: 日志 / Logs
+      description: |
+        连接详情 → 日志，或 设置 → 关于 → 打开日志目录。**请先删除服务器地址、用户名、文件名等敏感信息。**
+        Connection details → Logs, or Settings → About → open log folder. **Remove server addresses, user names and file names first.**
+      render: text

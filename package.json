@@ -1,0 +1,113 @@
+{
+  "name": "cloudmount",
+  "productName": "CloudMount",
+  "version": "1.4.1",
+  "description": "CloudMount - 将 WebDAV / FTP / SFTP 远程目录挂载为 Windows 本地磁盘，并支持本地文件夹双向同步 / 克隆",
+  "author": {
+    "name": "橙子陈 (Chen-hash30)",
+    "url": "https://github.com/Chen-hash30"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/Chen-hash30/cloudmount#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Chen-hash30/cloudmount.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Chen-hash30/cloudmount/issues"
+  },
+  "keywords": [
+    "webdav",
+    "sftp",
+    "ftp",
+    "ftps",
+    "rclone",
+    "winfsp",
+    "mount",
+    "network-drive",
+    "folder-sync",
+    "electron",
+    "windows"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "main": "src/main/main.js",
+  "scripts": {
+    "start": "electron .",
+    "fetch-deps": "node scripts/fetch-deps.js",
+    "dist": "node scripts/fetch-deps.js && node scripts/prepare-wincodesign.js && electron-builder --win nsis --x64",
+    "prepare-tools": "node scripts/prepare-wincodesign.js",
+    "test": "node scripts/test.js"
+  },
+  "devDependencies": {
+    "electron": "^33.2.1",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.cloudmount.app",
+    "productName": "CloudMount",
+    "copyright": "Copyright © 2026 橙子陈 (Chen-hash30) and CloudMount contributors",
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "src/**/*",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "vendor/rclone.exe",
+        "to": "bin/rclone.exe"
+      },
+      {
+        "from": "vendor/winfsp.msi",
+        "to": "winfsp.msi"
+      },
+      {
+        "from": "THIRD_PARTY_NOTICES.txt",
+        "to": "THIRD_PARTY_NOTICES.txt"
+      },
+      {
+        "from": "LICENSE",
+        "to": "LICENSE.txt"
+      }
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.ico",
+      "requestedExecutionLevel": "asInvoker",
+      "artifactName": "CloudMount-Setup-${version}.${ext}",
+      "signAndEditExecutable": false
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": true,
+      "allowElevation": true,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "CloudMount",
+      "uninstallDisplayName": "CloudMount",
+      "installerIcon": "build/icon.ico",
+      "uninstallerIcon": "build/icon.ico",
+      "installerHeaderIcon": "build/icon.ico",
+      "include": "build/installer.nsh",
+      "installerLanguages": [
+        "zh_CN"
+      ],
+      "language": "2052",
+      "deleteAppDataOnUninstall": false,
+      "runAfterFinish": true
+    },
+    "afterPack": "scripts/after-pack.js"
+  }
+}

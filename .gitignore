@@ -1,0 +1,11 @@
+node_modules/
+dist/
+vendor/*.exe
+vendor/*.msi
+vendor/*.zip
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

@@ -1,0 +1,78 @@
+CloudMount 第三方组件声明 / Third-party notices
+=================================================
+
+CloudMount 本身以 MIT 协议发布（见 LICENSE.txt）。安装包中包含或使用了以下第三方组件，
+它们各自遵循自己的协议。
+CloudMount itself is released under the MIT License (see LICENSE.txt). The installer
+includes or uses the following third-party components, each under its own license.
+
+-------------------------------------------------------------------------------
+1. rclone  (MIT)
+   https://rclone.org/   源码 / Source: https://github.com/rclone/rclone
+   随安装包分发 / Distributed as: resources\bin\rclone.exe（官方未修改版本 / unmodified official build）
+-------------------------------------------------------------------------------
+Copyright (C) 2012 by Nick Craig-Wood http://www.craig-wood.com/nick/
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+-------------------------------------------------------------------------------
+2. WinFsp - Windows File System Proxy  (GPLv3 with FLOSS exception)
+   https://winfsp.dev/   源码 / Source: https://github.com/winfsp/winfsp
+   随安装包分发 / Distributed as: resources\winfsp.msi（官方未修改版本 / unmodified official installer）
+-------------------------------------------------------------------------------
+Copyright (C) Bill Zissimopoulos
+
+WinFsp 采用 GNU 通用公共许可证第 3 版（GPLv3），并附带 FLOSS 例外。完整协议文本和
+FLOSS 例外见：
+WinFsp is licensed under the GNU General Public License version 3 (GPLv3) with a
+FLOSS exception. The full license text and the exception are available at:
+  https://github.com/winfsp/winfsp/blob/master/License.txt
+WinFsp 的完整源代码可以从上面的源码地址获取。
+The complete source code of WinFsp is available from the source URL above.
+
+-------------------------------------------------------------------------------
+3. Electron  (MIT)
+   https://www.electronjs.org/   源码 / Source: https://github.com/electron/electron
+-------------------------------------------------------------------------------
+Copyright (c) Electron contributors
+Copyright (c) 2013-2020 GitHub Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+Electron 自带的 Chromium、Node.js 等组件的许可证随 Electron 一起分发，位于安装目录中的
+LICENSES.chromium.html 和 LICENSE.electron.txt。
+The licenses of Chromium, Node.js and other components bundled with Electron are
+distributed with it as LICENSES.chromium.html and LICENSE.electron.txt in the
+installation directory.
